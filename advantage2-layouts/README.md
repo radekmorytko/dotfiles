@@ -1,33 +1,32 @@
-## Kinesis advantage2 keyboard mappings for macOS
+# Kinesis advantage2 keyboard mappings for linux (omarchy), macOS (pending)
 
-Note: keycodes can be found in the kinesis docs, present in the vDrive.
+## Mappings configuration of kinesis advantage2
+
+### Layouts: location tokens and action tokens
+
+Location tokens: what is the "token" for the given key, e.g. `lctrl` is a token for the left thumb (top-left corner) key.
+
+Action token: what are the names of the actions, e.g. "Left Windows" maps to "lwin".
+
+Note: keycodes can be found in the kinesis docs, section 13.1, present in the vDrive or [here](https://kinesis-ergo.com/wp-content/uploads/Adv2-Users-Manual-01-07-19_us.pdf)
+
+### Syntax
+
+`[Location Token]>[Action Token]`
+
+Example:
+```
+[up]>[down]
+```
+
+`[up]` key is mapped to `[down]` action (in isolation it means both `up` and `down` arrows are mapped to).
 
 
-# Mapping files
+## HOWTO
 
-* `l_qwerty.txt` - laptop mappings
-* `m_qwerty.txt` - mac mappings
-
-# First time mapping creation
-
-* enter power user mode
-* mount vDrive
-* copy `l_qwery.txt` or `m_qwerty.txt` as `qwerty.txt` to vDrive
-* unmount
-* `prog+F2` and then press `l` or `m`, depends on which file you copied
-* repeat for the other letter
-
-# Setting custom mappings
-* enter the PUM (power user mode, progm+shift+esc)
-* mount vDrive (progm+F1)
-* copy the layout file
-  * to apply changes withouth unmounting: `progm+F3` (reloads qwerty mappings)
-* unmount the disk (`diskutil unmount <device>`)
-* deactive vDrive (progm+F1)
-* deactivate power user mode
-
-Mappings, keypad:
-Left control -> Control
-Left alt -> Option
-Right alt -> Option
-Right control -> Command
+* enter power user mode (`progm+shift+esc`)
+* mount the vDrive `progm + f1`
+* create / modify the existing layout, e.g. `1_qwerty.txt`
+* once saved, unmount the vDrive, e.g. `umount /run/media/radek/ADVANTAGE2`
+* unmount vDrive via the keyboard `progm + f1`
+* activate / reload the layout: `progm + {hotkey}`, e.g. `progm + 1`
