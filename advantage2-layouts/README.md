@@ -70,4 +70,4 @@ dotfiles master  ❯ <<EOF
 * create / modify the existing layout, ideally a custom one, e.g. `1_qwerty.txt`
 * once saved, unmount the vDrive, e.g. `umount /run/media/radek/ADVANTAGE2`
 * unmount vDrive via the keyboard `progm + f1`
-* activate / reload the layout: `progm + {hotkey}`, e.g. `progm + 1
+* activate / reload the layout: `progm + {hotkey}`, e.g. `progm + 1`
