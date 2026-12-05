@@ -1,4 +1,7 @@
 [up]>[down]
 [down]>[up]
+[home]>[lalt]
+[lctrl]>[lwin]
+[lalt]>[lctrl]
+[rctrl]>[rwin]
 [rwin]>[ralt]
-[kp-rwin]>[kp-ralt]

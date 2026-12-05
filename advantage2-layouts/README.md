@@ -1,5 +1,24 @@
 # Kinesis advantage2 keyboard mappings for linux (omarchy), macOS (pending)
 
+## Current configurations
+
+`l_qwerty.txt` - layout for `l`aptop (linux, omarchy).
+
+Left thumb cluster, from left to right:
+* super (cmd)
+* left control
+
+Right thumb cluster, from left to right:
+* alt (option), good for writing Polish characters
+* right super (cmd)
+
+### Testing
+
+Use `evtest` to verify the current layout.
+
+Installation in omarchy: `sudo pacman -S evtest`.
+Then run it in terminal.
+
 ## Mappings configuration of kinesis advantage2
 
 ### Layouts: location tokens and action tokens
@@ -51,4 +70,4 @@ dotfiles master  ❯ <<EOF
 * create / modify the existing layout, ideally a custom one, e.g. `1_qwerty.txt`
 * once saved, unmount the vDrive, e.g. `umount /run/media/radek/ADVANTAGE2`
 * unmount vDrive via the keyboard `progm + f1`
-* activate / reload the layout: `progm + {hotkey}`, e.g. `progm + 1`
+* activate / reload the layout: `progm + {hotkey}`, e.g. `progm + 1
